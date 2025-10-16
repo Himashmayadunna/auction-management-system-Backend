@@ -1,0 +1,121 @@
+﻿# Backend Setup and Troubleshooting Guide
+
+## Quick Start
+
+1. **Start the API Server:**
+   ```bash
+   cd WebApplication3
+   dotnet run
+   ```
+   Or press F5 in Visual Studio
+
+2. **API URLs:**
+   - HTTPS: `https://localhost:7188`
+   - HTTP: `http://localhost:5277`
+
+3. **Test the API:**
+   ```powershell
+   .\test-api.ps1
+   ```
+
+## Frontend Configuration
+
+Update your frontend environment variables:
+
+**For HTTPS (recommended for production):**
+```env
+NEXT_PUBLIC_API_URL=https://localhost:7188/api
+```
+
+**For HTTP (if HTTPS certificate issues):**
+```env
+NEXT_PUBLIC_API_URL=http://localhost:5277/api
+```
+
+## Available Endpoints
+
+- `GET /api/health` - General health check
+- `GET /api/auth/health` - Auth service health check
+- `POST /api/auth/register` - User registration
+- `POST /api/auth/login` - User login
+
+## CORS Configuration
+
+The backend is configured to allow requests from:
+- `http://localhost:3000` (Next.js default)
+- `https://localhost:3000` (Next.js HTTPS)
+- `http://localhost:3001` (Alternative port)
+- `https://localhost:3001` (Alternative port HTTPS)
+
+## Common Issues & Solutions
+
+### 1. CORS Error
+**Error:** `Access to fetch at 'https://localhost:7188/api/auth/register' from origin 'http://localhost:3000' has been blocked by CORS policy`
+
+**Solution:** CORS is now properly configured. Make sure you're restarted the backend server after the changes.
+
+### 2. HTTPS Certificate Issues
+**Error:** `SSL connection error` or certificate warnings
+
+**Solutions:**
+- **Option A:** Use HTTP instead of HTTPS in your frontend:
+  ```env
+  NEXT_PUBLIC_API_URL=http://localhost:5277/api
+  ```
+- **Option B:** Accept the certificate in browser by visiting `https://localhost:7188` and clicking "Advanced" ? "Proceed to localhost"
+
+### 3. Connection Refused
+**Error:** `ERR_CONNECTION_REFUSED`
+
+**Solutions:**
+- Make sure the backend server is running (`dotnet run`)
+- Check if the ports 7188/5277 are available
+- Try restarting the backend server
+- Check Windows Firewall settings
+
+### 4. Server 500 Errors
+**Error:** Internal server error
+
+**Solutions:**
+- Check the backend console for detailed error messages
+- Verify database connection (SQL Server LocalDB should be running)
+- Check if JWT settings are properly configured in `appsettings.json`
+
+### 5. Database Issues
+**Error:** Database connection errors
+
+**Solutions:**
+```bash
+# Apply migrations
+dotnet ef database update
+
+# If migrations don't exist
+dotnet ef migrations add InitialCreate
+dotnet ef database update
+```
+
+## Testing Registration
+
+Example registration request:
+```json
+POST /api/auth/register
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john@example.com",
+  "password": "Password123!",
+  "confirmPassword": "Password123!",
+  "accountType": "Buyer",
+  "agreeToTerms": true,
+  "receiveUpdates": false
+}
+```
+
+## Development Tips
+
+1. **Enable detailed logging** - Already configured in `appsettings.Development.json`
+2. **Use HTTP for development** if HTTPS causes issues
+3. **Check browser dev tools** Network tab for actual error details
+4. **Test API endpoints directly** using the test script or Postman/Thunder Client

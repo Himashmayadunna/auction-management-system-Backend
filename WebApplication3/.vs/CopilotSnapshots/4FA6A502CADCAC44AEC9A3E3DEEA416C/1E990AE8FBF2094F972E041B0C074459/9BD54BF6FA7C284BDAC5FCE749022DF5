@@ -1,0 +1,284 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
+using AuctionHouse.API.DTOs;
+using AuctionHouse.API.Services;
+using System.Security.Claims;
+using System.IdentityModel.Tokens.Jwt;
+
+namespace AuctionHouse.API.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class BiddingController : ControllerBase
+    {
+        private readonly IBiddingService _biddingService;
+        private readonly ILogger<BiddingController> _logger;
+
+        public BiddingController(IBiddingService biddingService, ILogger<BiddingController> logger)
+        {
+            _biddingService = biddingService;
+            _logger = logger;
+        }
+
+        /// <summary>
+        /// Place a bid on an auction (Buyers only)
+        /// </summary>
+        [HttpPost("auctions/{auctionId}/bid")]
+        [Authorize]
+        public async Task<IActionResult> PlaceBid(int auctionId, [FromBody] PlaceBidDto placeBidDto)
+        {
+            try
+            {
+                var userId = GetUserIdFromToken();
+                var userAccountType = GetUserAccountTypeFromToken();
+
+                _logger.LogInformation("User {UserId} ({AccountType}) attempting to place bid of ${Amount} on auction {AuctionId}", 
+                    userId, userAccountType, placeBidDto.Amount, auctionId);
+
+                // Ensure only buyers can place bids
+                if (userAccountType != "Buyer")
+                {
+                    return Forbid("Only buyers can place bids on auctions");
+                }
+
+                if (!ModelState.IsValid)
+                {
+                    var errors = ModelState.Values
+                        .SelectMany(v => v.Errors)
+                        .Select(e => e.ErrorMessage)
+                        .ToList();
+
+                    return BadRequest(new ErrorResponseDto
+                    {
+                        Message = "Validation failed",
+                        Errors = errors
+                    });
+                }
+
+                var bid = await _biddingService.PlaceBidAsync(auctionId, userId, placeBidDto.Amount);
+
+                _logger.LogInformation("Bid placed successfully - Bid ID: {BidId}, Amount: ${Amount}", 
+                    bid.BidId, bid.Amount);
+
+                return Ok(new
+                {
+                    success = true,
+                    message = "Bid placed successfully",
+                    data = bid
+                });
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error placing bid on auction {AuctionId}: {ErrorMessage}", auctionId, ex.Message);
+                
+                return BadRequest(new ErrorResponseDto
+                {
+                    Message = ex.Message,
+                    Errors = new List<string> { ex.Message }
+                });
+            }
+        }
+
+        /// <summary>
+        /// Get all bids for a specific auction
+        /// </summary>
+        [HttpGet("auctions/{auctionId}/bids")]
+        public async Task<IActionResult> GetAuctionBids(int auctionId, 
+            [FromQuery] int page = 1, 
+            [FromQuery] int pageSize = 50)
+        {
+            try
+            {
+                _logger.LogInformation("Getting bids for auction {AuctionId}", auctionId);
+                
+                var bids = await _biddingService.GetAuctionBidsAsync(auctionId, page, pageSize);
+                
+                return Ok(new
+                {
+                    success = true,
+                    data = bids,
+                    pagination = new
+                    {
+                        page,
+                        pageSize,
+                        totalItems = bids.Count
+                    }
+                });
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error getting bids for auction {AuctionId}: {ErrorMessage}", auctionId, ex.Message);
+                
+                return BadRequest(new ErrorResponseDto
+                {
+                    Message = ex.Message,
+                    Errors = new List<string> { ex.Message }
+                });
+            }
+        }
+
+        /// <summary>
+        /// Get user's bidding history
+        /// </summary>
+        [HttpGet("my-bids")]
+        [Authorize]
+        public async Task<IActionResult> GetMyBids(
+            [FromQuery] int page = 1,
+            [FromQuery] int pageSize = 20,
+            [FromQuery] string status = null) // "active", "won", "lost"
+        {
+            try
+            {
+                var userId = GetUserIdFromToken();
+                _logger.LogInformation("Getting bidding history for user {UserId}", userId);
+                
+                var bids = await _biddingService.GetUserBidsAsync(userId, page, pageSize, status);
+                
+                return Ok(new
+                {
+                    success = true,
+                    data = bids,
+                    pagination = new
+                    {
+                        page,
+                        pageSize,
+                        totalItems = bids.Count
+                    }
+                });
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error getting user bids for user {UserId}: {ErrorMessage}", GetUserIdFromToken(), ex.Message);
+                
+                return BadRequest(new ErrorResponseDto
+                {
+                    Message = ex.Message,
+                    Errors = new List<string> { ex.Message }
+                });
+            }
+        }
+
+        /// <summary>
+        /// Get winning bids for a user
+        /// </summary>
+        [HttpGet("my-wins")]
+        [Authorize]
+        public async Task<IActionResult> GetMyWinningBids(
+            [FromQuery] int page = 1,
+            [FromQuery] int pageSize = 20)
+        {
+            try
+            {
+                var userId = GetUserIdFromToken();
+                _logger.LogInformation("Getting winning bids for user {UserId}", userId);
+                
+                var winningBids = await _biddingService.GetUserWinningBidsAsync(userId, page, pageSize);
+                
+                return Ok(new
+                {
+                    success = true,
+                    data = winningBids,
+                    pagination = new
+                    {
+                        page,
+                        pageSize,
+                        totalItems = winningBids.Count
+                    }
+                });
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error getting winning bids for user {UserId}: {ErrorMessage}", GetUserIdFromToken(), ex.Message);
+                
+                return BadRequest(new ErrorResponseDto
+                {
+                    Message = ex.Message,
+                    Errors = new List<string> { ex.Message }
+                });
+            }
+        }
+
+        /// <summary>
+        /// Get bid statistics for an auction
+        /// </summary>
+        [HttpGet("auctions/{auctionId}/stats")]
+        public async Task<IActionResult> GetBidStatistics(int auctionId)
+        {
+            try
+            {
+                _logger.LogInformation("Getting bid statistics for auction {AuctionId}", auctionId);
+                
+                var stats = await _biddingService.GetBidStatisticsAsync(auctionId);
+                
+                return Ok(new
+                {
+                    success = true,
+                    data = stats
+                });
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error getting bid statistics for auction {AuctionId}: {ErrorMessage}", auctionId, ex.Message);
+                
+                return BadRequest(new ErrorResponseDto
+                {
+                    Message = ex.Message,
+                    Errors = new List<string> { ex.Message }
+                });
+            }
+        }
+
+        /// <summary>
+        /// Get current highest bid for an auction
+        /// </summary>
+        [HttpGet("auctions/{auctionId}/highest-bid")]
+        public async Task<IActionResult> GetHighestBid(int auctionId)
+        {
+            try
+            {
+                _logger.LogInformation("Getting highest bid for auction {AuctionId}", auctionId);
+                
+                var highestBid = await _biddingService.GetHighestBidAsync(auctionId);
+                
+                return Ok(new
+                {
+                    success = true,
+                    data = highestBid
+                });
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error getting highest bid for auction {AuctionId}: {ErrorMessage}", auctionId, ex.Message);
+                
+                return BadRequest(new ErrorResponseDto
+                {
+                    Message = ex.Message,
+                    Errors = new List<string> { ex.Message }
+                });
+            }
+        }
+
+        private int GetUserIdFromToken()
+        {
+            // Try both possible claim types for user ID
+            var userIdClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value ?? 
+                              User.FindFirst(JwtRegisteredClaimNames.Sub)?.Value;
+            
+            if (string.IsNullOrEmpty(userIdClaim) || !int.TryParse(userIdClaim, out int userId))
+            {
+                throw new Exception("Invalid token: User ID not found");
+            }
+            return userId;
+        }
+
+        private string GetUserAccountTypeFromToken()
+        {
+            var accountTypeClaim = User.FindFirst("AccountType")?.Value;
+            if (string.IsNullOrEmpty(accountTypeClaim))
+            {
+                throw new Exception("Invalid token: Account type not found");
+            }
+            return accountTypeClaim;
+        }
+    }
+}

@@ -1,0 +1,111 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using AuctionHouse.API.DTOs;
+using AuctionHouse.API.Services;
+
+namespace AuctionHouse.API.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class AuthController : ControllerBase
+    {
+        private readonly IAuthService _authService;
+
+        public AuthController(IAuthService authService)
+        {
+            _authService = authService;
+        }
+
+        /// <summary>
+        /// Register a new user
+        /// </summary>
+        [HttpPost("register")]
+        public async Task<IActionResult> Register([FromBody] RegisterDto registerDto)
+        {
+            try
+            {
+                if (!ModelState.IsValid)
+                {
+                    var errors = ModelState.Values
+                        .SelectMany(v => v.Errors)
+                        .Select(e => e.ErrorMessage)
+                        .ToList();
+
+                    return BadRequest(new ErrorResponseDto
+                    {
+                        Message = "Validation failed",
+                        Errors = errors
+                    });
+                }
+
+                var response = await _authService.RegisterAsync(registerDto);
+                return Ok(new
+                {
+                    success = true,
+                    message = "User registered successfully",
+                    data = response
+                });
+            }
+            catch (Exception ex)
+            {
+                return BadRequest(new ErrorResponseDto
+                {
+                    Message = ex.Message,
+                    Errors = new List<string> { ex.Message }
+                });
+            }
+        }
+
+        /// <summary>
+        /// Login user
+        /// </summary>
+        [HttpPost("login")]
+        public async Task<IActionResult> Login([FromBody] LoginDto loginDto)
+        {
+            try
+            {
+                if (!ModelState.IsValid)
+                {
+                    var errors = ModelState.Values
+                        .SelectMany(v => v.Errors)
+                        .Select(e => e.ErrorMessage)
+                        .ToList();
+
+                    return BadRequest(new ErrorResponseDto
+                    {
+                        Message = "Validation failed",
+                        Errors = errors
+                    });
+                }
+
+                var response = await _authService.LoginAsync(loginDto);
+                return Ok(new
+                {
+                    success = true,
+                    message = "Login successful",
+                    data = response
+                });
+            }
+            catch (Exception ex)
+            {
+                return Unauthorized(new ErrorResponseDto
+                {
+                    Message = ex.Message,
+                    Errors = new List<string> { ex.Message }
+                });
+            }
+        }
+
+        /// <summary>
+        /// Health check endpoint
+        /// </summary>
+        [HttpGet("health")]
+        public IActionResult Health()
+        {
+            return Ok(new
+            {
+                status = "healthy",
+                timestamp = DateTime.UtcNow
+            });
+        }
+    }
+}

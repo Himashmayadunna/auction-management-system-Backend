@@ -1,0 +1,63 @@
+﻿# Test script for API endpoints
+# Run this after starting your API server
+
+$baseUrl = "https://localhost:7188"  # Adjust port as needed
+$httpUrl = "http://localhost:5188"   # HTTP alternative
+
+Write-Host "Testing API endpoints..." -ForegroundColor Green
+
+# Test 1: Health check endpoint
+Write-Host "`n1. Testing health endpoint..." -ForegroundColor Yellow
+try {
+    $response = Invoke-RestMethod -Uri "$baseUrl/api/health" -Method Get -SkipCertificateCheck
+    Write-Host "✅ Health check passed: $($response | ConvertTo-Json)" -ForegroundColor Green
+}
+catch {
+    Write-Host "❌ HTTPS Health check failed: $($_.Exception.Message)" -ForegroundColor Red
+    try {
+        $response = Invoke-RestMethod -Uri "$httpUrl/api/health" -Method Get
+        Write-Host "✅ HTTP Health check passed: $($response | ConvertTo-Json)" -ForegroundColor Green
+    }
+    catch {
+        Write-Host "❌ HTTP Health check also failed: $($_.Exception.Message)" -ForegroundColor Red
+    }
+}
+
+# Test 2: Auth health endpoint
+Write-Host "`n2. Testing auth health endpoint..." -ForegroundColor Yellow
+try {
+    $response = Invoke-RestMethod -Uri "$baseUrl/api/auth/health" -Method Get -SkipCertificateCheck
+    Write-Host "✅ Auth health check passed: $($response | ConvertTo-Json)" -ForegroundColor Green
+}
+catch {
+    Write-Host "❌ HTTPS Auth health check failed: $($_.Exception.Message)" -ForegroundColor Red
+    try {
+        $response = Invoke-RestMethod -Uri "$httpUrl/api/auth/health" -Method Get
+        Write-Host "✅ HTTP Auth health check passed: $($response | ConvertTo-Json)" -ForegroundColor Green
+    }
+    catch {
+        Write-Host "❌ HTTP Auth health check also failed: $($_.Exception.Message)" -ForegroundColor Red
+    }
+}
+
+# Test 3: CORS preflight
+Write-Host "`n3. Testing CORS preflight..." -ForegroundColor Yellow
+try {
+    $headers = @{
+        'Origin' = 'http://localhost:3000'
+        'Access-Control-Request-Method' = 'POST'
+        'Access-Control-Request-Headers' = 'Content-Type'
+    }
+    $response = Invoke-WebRequest -Uri "$baseUrl/api/auth/register" -Method Options -Headers $headers -SkipCertificateCheck
+    Write-Host "✅ CORS preflight passed: Status $($response.StatusCode)" -ForegroundColor Green
+    Write-Host "Access-Control-Allow-Origin: $($response.Headers['Access-Control-Allow-Origin'])"
+}
+catch {
+    Write-Host "❌ CORS preflight failed: $($_.Exception.Message)" -ForegroundColor Red
+}
+
+Write-Host "`n🔧 If tests fail, make sure:" -ForegroundColor Cyan
+Write-Host "   - Your API server is running" -ForegroundColor White
+Write-Host "   - Check the correct port number in launchSettings.json" -ForegroundColor White
+Write-Host "   - Try both HTTP and HTTPS URLs" -ForegroundColor White
+Write-Host "   - Check Windows Defender/Firewall settings" -ForegroundColor White

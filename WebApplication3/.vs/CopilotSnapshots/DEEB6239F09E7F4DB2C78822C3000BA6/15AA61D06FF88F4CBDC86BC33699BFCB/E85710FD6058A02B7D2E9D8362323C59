@@ -1,0 +1,167 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace AuctionHouse.API.DTOs
+{
+    public class CreateAuctionDto
+    {
+        [Required(ErrorMessage = "Title is required")]
+        [StringLength(200, ErrorMessage = "Title cannot exceed 200 characters")]
+        public string Title { get; set; }
+
+        [Required(ErrorMessage = "Description is required")]
+        [StringLength(2000, ErrorMessage = "Description cannot exceed 2000 characters")]
+        public string Description { get; set; }
+
+        [Required(ErrorMessage = "Starting price is required")]
+        [Range(0.01, 999999.99, ErrorMessage = "Starting price must be between $0.01 and $999,999.99")]
+        public decimal StartingPrice { get; set; }
+
+        [Range(0.01, 999999.99, ErrorMessage = "Reserve price must be between $0.01 and $999,999.99")]
+        public decimal? ReservePrice { get; set; }
+
+        [Required(ErrorMessage = "Start time is required")]
+        public DateTime StartTime { get; set; }
+
+        [Required(ErrorMessage = "End time is required")]
+        public DateTime EndTime { get; set; }
+
+        [Required(ErrorMessage = "Category is required")]
+        [StringLength(50, ErrorMessage = "Category cannot exceed 50 characters")]
+        public string Category { get; set; }
+
+        [StringLength(100, ErrorMessage = "Condition cannot exceed 100 characters")]
+        public string Condition { get; set; }
+
+        [StringLength(500, ErrorMessage = "Location cannot exceed 500 characters")]
+        public string Location { get; set; }
+
+        [StringLength(500, ErrorMessage = "Shipping info cannot exceed 500 characters")]
+        public string ShippingInfo { get; set; }
+
+        public bool IsFeatured { get; set; } = false;
+
+        public List<CreateAuctionImageDto> Images { get; set; } = new List<CreateAuctionImageDto>();
+    }
+
+    public class CreateAuctionImageDto
+    {
+        [Required(ErrorMessage = "Image URL is required")]
+        [StringLength(500, ErrorMessage = "Image URL cannot exceed 500 characters")]
+        public string ImageUrl { get; set; }
+
+        [StringLength(200, ErrorMessage = "Alt text cannot exceed 200 characters")]
+        public string AltText { get; set; }
+
+        public bool IsPrimary { get; set; } = false;
+
+        public int DisplayOrder { get; set; } = 0;
+    }
+
+    public class UpdateAuctionDto
+    {
+        [Required(ErrorMessage = "Title is required")]
+        [StringLength(200, ErrorMessage = "Title cannot exceed 200 characters")]
+        public string Title { get; set; }
+
+        [Required(ErrorMessage = "Description is required")]
+        [StringLength(2000, ErrorMessage = "Description cannot exceed 2000 characters")]
+        public string Description { get; set; }
+
+        [Range(0.01, 999999.99, ErrorMessage = "Reserve price must be between $0.01 and $999,999.99")]
+        public decimal? ReservePrice { get; set; }
+
+        [Required(ErrorMessage = "End time is required")]
+        public DateTime EndTime { get; set; }
+
+        [Required(ErrorMessage = "Category is required")]
+        [StringLength(50, ErrorMessage = "Category cannot exceed 50 characters")]
+        public string Category { get; set; }
+
+        [StringLength(100, ErrorMessage = "Condition cannot exceed 100 characters")]
+        public string Condition { get; set; }
+
+        [StringLength(500, ErrorMessage = "Location cannot exceed 500 characters")]
+        public string Location { get; set; }
+
+        [StringLength(500, ErrorMessage = "Shipping info cannot exceed 500 characters")]
+        public string ShippingInfo { get; set; }
+
+        public bool IsFeatured { get; set; } = false;
+    }
+
+    public class AuctionResponseDto
+    {
+        public int AuctionId { get; set; }
+        public string Title { get; set; }
+        public string Description { get; set; }
+        public decimal StartingPrice { get; set; }
+        public decimal? ReservePrice { get; set; }
+        public decimal CurrentPrice { get; set; }
+        public DateTime StartTime { get; set; }
+        public DateTime EndTime { get; set; }
+        public string Category { get; set; }
+        public string Condition { get; set; }
+        public string Location { get; set; }
+        public string ShippingInfo { get; set; }
+        public bool IsActive { get; set; }
+        public bool IsFeatured { get; set; }
+        public int ViewCount { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public SellerInfoDto Seller { get; set; }
+        public List<AuctionImageDto> Images { get; set; } = new List<AuctionImageDto>();
+        public int TotalBids { get; set; }
+        public TimeSpan TimeRemaining { get; set; }
+        public string Status { get; set; } // "Active", "Ended", "Upcoming"
+    }
+
+    public class AuctionImageDto
+    {
+        public int ImageId { get; set; }
+        public string ImageUrl { get; set; }
+        public string AltText { get; set; }
+        public bool IsPrimary { get; set; }
+        public int DisplayOrder { get; set; }
+    }
+
+    public class SellerInfoDto
+    {
+        public int UserId { get; set; }
+        public string FirstName { get; set; }
+        public string LastName { get; set; }
+        public string Email { get; set; }
+    }
+
+    public class AuctionListDto
+    {
+        public int AuctionId { get; set; }
+        public string Title { get; set; }
+        public decimal StartingPrice { get; set; }
+        public decimal CurrentPrice { get; set; }
+        public DateTime EndTime { get; set; }
+        public string Category { get; set; }
+        public bool IsFeatured { get; set; }
+        public int ViewCount { get; set; }
+        public string PrimaryImageUrl { get; set; }
+        public int TotalBids { get; set; }
+        public TimeSpan TimeRemaining { get; set; }
+        public string Status { get; set; }
+        public SellerInfoDto Seller { get; set; }
+    }
+
+    public class PlaceBidDto
+    {
+        [Required(ErrorMessage = "Bid amount is required")]
+        [Range(0.01, 999999.99, ErrorMessage = "Bid amount must be between $0.01 and $999,999.99")]
+        public decimal Amount { get; set; }
+    }
+
+    public class BidResponseDto
+    {
+        public int BidId { get; set; }
+        public int AuctionId { get; set; }
+        public decimal Amount { get; set; }
+        public DateTime BidTime { get; set; }
+        public bool IsWinningBid { get; set; }
+        public string BidderName { get; set; }
+    }
+}

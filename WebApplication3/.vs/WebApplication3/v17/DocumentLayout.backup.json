@@ -1,0 +1,792 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\services\\ibiddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\services\\ibiddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\controllers\\debugcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controllers\\debugcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\dtos\\auctiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\dtos\\auctiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\webapplication3.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\webapplication3.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\migrations\\20251006080929_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\migrations\\20251006080929_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\migrations\\20251007183512_updateexistingauctiondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\migrations\\20251007183512_updateexistingauctiondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\dtos\\errorresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\dtos\\errorresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\migrations\\20251007183303_addmissingauctionfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\migrations\\20251007183303_addmissingauctionfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\migrations\\20251007183415_updateauctiondefaults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\migrations\\20251007183415_updateauctiondefaults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\services\\auctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\services\\auctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\migrations\\20251006202122_addauctionentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\migrations\\20251006202122_addauctionentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\controllers\\auctionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controllers\\auctionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\models\\auction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\models\\auction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\testing_guide.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\testing_guide.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\test-api.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\test-api.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\testapi.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\testapi.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\controllers\\biddingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controllers\\biddingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\services\\biddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\services\\biddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\services\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\services\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\setup-database.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\setup-database.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\test-bidding-system.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\test-bidding-system.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\quick-start.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\quick-start.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\database_troubleshooting.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\database_troubleshooting.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\diagnose-sql-server.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\diagnose-sql-server.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\fix-database-connection.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\fix-database-connection.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\controllers\\useritemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controllers\\useritemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\dtos\\useritemdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\dtos\\useritemdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\test-user-profile-management.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\test-user-profile-management.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\user_profile_management_api.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\user_profile_management_api.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\test-simple-passwords.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\test-simple-passwords.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\quick-password-test.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\quick-password-test.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\debug-bidding.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\debug-bidding.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\quick-bidding-test.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\quick-bidding-test.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\bidding_error_fix.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\bidding_error_fix.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\comprehensive-bidding-diagnosis.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\comprehensive-bidding-diagnosis.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\quick-fix-test.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\quick-fix-test.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|c:\\users\\asus\\source\\repos\\webapplication3\\webapplication3\\bidding_error_complete_fix.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{18AC69F6-98E4-4105-9384-139BE4951489}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\bidding_error_complete_fix.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\JwtService.cs",
+              "RelativeToolTip": "WebApplication3\\Services\\JwtService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T08:07:15.369Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "quick-fix-test.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\quick-fix-test.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\quick-fix-test.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\quick-fix-test.ps1",
+              "RelativeToolTip": "WebApplication3\\quick-fix-test.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-14T09:33:15.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "comprehensive-bidding-diagnosis.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\comprehensive-bidding-diagnosis.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\comprehensive-bidding-diagnosis.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\comprehensive-bidding-diagnosis.ps1",
+              "RelativeToolTip": "WebApplication3\\comprehensive-bidding-diagnosis.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIBAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-14T09:31:53.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WebApplication3\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwIYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:54:19.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DebugController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\DebugController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controllers\\DebugController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\DebugController.cs",
+              "RelativeToolTip": "WebApplication3\\Controllers\\DebugController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAgwOMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:20:03.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IBiddingService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\IBiddingService.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Services\\IBiddingService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\IBiddingService.cs",
+              "RelativeToolTip": "WebApplication3\\Services\\IBiddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:03:41.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BIDDING_ERROR_COMPLETE_FIX.md",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\BIDDING_ERROR_COMPLETE_FIX.md",
+              "RelativeDocumentMoniker": "WebApplication3\\BIDDING_ERROR_COMPLETE_FIX.md",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\BIDDING_ERROR_COMPLETE_FIX.md",
+              "RelativeToolTip": "WebApplication3\\BIDDING_ERROR_COMPLETE_FIX.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMIAAAChAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-14T09:33:59.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuctionDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DTOs\\AuctionDTOs.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\DTOs\\AuctionDTOs.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DTOs\\AuctionDTOs.cs",
+              "RelativeToolTip": "WebApplication3\\DTOs\\AuctionDTOs.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAgwPQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:29:24.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "debug-bidding.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\debug-bidding.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\debug-bidding.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\debug-bidding.ps1",
+              "RelativeToolTip": "WebApplication3\\debug-bidding.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANUAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-14T09:19:32.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "quick-bidding-test.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\quick-bidding-test.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\quick-bidding-test.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\quick-bidding-test.ps1",
+              "RelativeToolTip": "WebApplication3\\quick-bidding-test.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-14T09:20:41.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BIDDING_ERROR_FIX.md",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\BIDDING_ERROR_FIX.md",
+              "RelativeDocumentMoniker": "WebApplication3\\BIDDING_ERROR_FIX.md",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\BIDDING_ERROR_FIX.md",
+              "RelativeToolTip": "WebApplication3\\BIDDING_ERROR_FIX.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-14T09:22:01.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\AuthService.cs",
+              "RelativeToolTip": "WebApplication3\\Services\\AuthService.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T05:21:27.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "test-simple-passwords.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\test-simple-passwords.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\test-simple-passwords.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\test-simple-passwords.ps1",
+              "RelativeToolTip": "WebApplication3\\test-simple-passwords.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-14T09:10:49.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "quick-password-test.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\quick-password-test.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\quick-password-test.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\quick-password-test.ps1",
+              "RelativeToolTip": "WebApplication3\\quick-password-test.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-14T09:12:00.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "WebApplication3\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACgBAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T05:23:55.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\UserItemsController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controllers\\UserItemsController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\UserItemsController.cs",
+              "RelativeToolTip": "WebApplication3\\Controllers\\UserItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T05:25:06.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "USER_PROFILE_MANAGEMENT_API.md",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\USER_PROFILE_MANAGEMENT_API.md",
+              "RelativeDocumentMoniker": "WebApplication3\\USER_PROFILE_MANAGEMENT_API.md",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\USER_PROFILE_MANAGEMENT_API.md",
+              "RelativeToolTip": "WebApplication3\\USER_PROFILE_MANAGEMENT_API.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALMBAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-10T05:28:10.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserItemDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DTOs\\UserItemDTOs.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\DTOs\\UserItemDTOs.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DTOs\\UserItemDTOs.cs",
+              "RelativeToolTip": "WebApplication3\\DTOs\\UserItemDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T05:25:15.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "test-user-profile-management.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\test-user-profile-management.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\test-user-profile-management.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\test-user-profile-management.ps1",
+              "RelativeToolTip": "WebApplication3\\test-user-profile-management.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8BAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-10T05:27:26.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebApplication3.http",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\WebApplication3.http",
+              "RelativeDocumentMoniker": "WebApplication3\\WebApplication3.http",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\WebApplication3.http",
+              "RelativeToolTip": "WebApplication3\\WebApplication3.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-09T08:37:51.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "fix-database-connection.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\fix-database-connection.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\fix-database-connection.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\fix-database-connection.ps1",
+              "RelativeToolTip": "WebApplication3\\fix-database-connection.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKwAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-09T09:35:03.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DATABASE_TROUBLESHOOTING.md",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DATABASE_TROUBLESHOOTING.md",
+              "RelativeDocumentMoniker": "WebApplication3\\DATABASE_TROUBLESHOOTING.md",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DATABASE_TROUBLESHOOTING.md",
+              "RelativeToolTip": "WebApplication3\\DATABASE_TROUBLESHOOTING.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-09T09:34:05.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "diagnose-sql-server.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\diagnose-sql-server.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\diagnose-sql-server.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\diagnose-sql-server.ps1",
+              "RelativeToolTip": "WebApplication3\\diagnose-sql-server.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-09T09:34:34.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BiddingService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\BiddingService.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Services\\BiddingService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\BiddingService.cs",
+              "RelativeToolTip": "WebApplication3\\Services\\BiddingService.cs",
+              "ViewState": "AgIAAGMBAAAAAAAAAEBVwGcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:04:23.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\README.md",
+              "RelativeDocumentMoniker": "WebApplication3\\README.md",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\README.md",
+              "RelativeToolTip": "WebApplication3\\README.md",
+              "ViewState": "AgIAAA4BAAAAAAAAAIBJwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-09T09:08:45.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BiddingController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\BiddingController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controllers\\BiddingController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\BiddingController.cs",
+              "RelativeToolTip": "WebApplication3\\Controllers\\BiddingController.cs",
+              "ViewState": "AgIAAOIBAAAAAAAAAEBVwOYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:03:33.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "quick-start.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\quick-start.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\quick-start.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\quick-start.ps1",
+              "RelativeToolTip": "WebApplication3\\quick-start.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-09T09:10:59.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "test-bidding-system.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\test-bidding-system.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\test-bidding-system.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\test-bidding-system.ps1",
+              "RelativeToolTip": "WebApplication3\\test-bidding-system.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIBAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-09T09:07:54.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "setup-database.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\setup-database.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\setup-database.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\setup-database.ps1",
+              "RelativeToolTip": "WebApplication3\\setup-database.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-09T09:06:17.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Services\\DatabaseSeeder.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\DatabaseSeeder.cs",
+              "RelativeToolTip": "WebApplication3\\Services\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAFcBAAAAAAAAAABBwFgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:06:01.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication3\\appsettings.json",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\appsettings.json",
+              "RelativeToolTip": "WebApplication3\\appsettings.json",
+              "ViewState": "AgIAABAAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-09T09:05:15.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "WebApplication3\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:12:08.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251007183512_UpdateExistingAuctionData.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251007183512_UpdateExistingAuctionData.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Migrations\\20251007183512_UpdateExistingAuctionData.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251007183512_UpdateExistingAuctionData.cs",
+              "RelativeToolTip": "WebApplication3\\Migrations\\20251007183512_UpdateExistingAuctionData.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:35:22.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251006080929_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251006080929_InitialCreate.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Migrations\\20251006080929_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251006080929_InitialCreate.cs",
+              "RelativeToolTip": "WebApplication3\\Migrations\\20251006080929_InitialCreate.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBsAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:11:54.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251007183303_AddMissingAuctionFields.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251007183303_AddMissingAuctionFields.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Migrations\\20251007183303_AddMissingAuctionFields.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251007183303_AddMissingAuctionFields.cs",
+              "RelativeToolTip": "WebApplication3\\Migrations\\20251007183303_AddMissingAuctionFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:29:11.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DTOs\\ErrorResponseDto.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\DTOs\\ErrorResponseDto.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DTOs\\ErrorResponseDto.cs",
+              "RelativeToolTip": "WebApplication3\\DTOs\\ErrorResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:01:37.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251007183415_UpdateAuctionDefaults.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251007183415_UpdateAuctionDefaults.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Migrations\\20251007183415_UpdateAuctionDefaults.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251007183415_UpdateAuctionDefaults.cs",
+              "RelativeToolTip": "WebApplication3\\Migrations\\20251007183415_UpdateAuctionDefaults.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:42:56.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuctionService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\AuctionService.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Services\\AuctionService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Services\\AuctionService.cs",
+              "RelativeToolTip": "WebApplication3\\Services\\AuctionService.cs",
+              "ViewState": "AgIAAO4BAAAAAAAAAEBVwPIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:53:19.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251006202122_AddAuctionEntities.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251006202122_AddAuctionEntities.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Migrations\\20251006202122_AddAuctionEntities.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Migrations\\20251006202122_AddAuctionEntities.cs",
+              "RelativeToolTip": "WebApplication3\\Migrations\\20251006202122_AddAuctionEntities.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAkwMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:06:21.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Program.cs",
+              "RelativeToolTip": "WebApplication3\\Program.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAEBVwNAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:54:46.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuctionsController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\AuctionsController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controllers\\AuctionsController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Controllers\\AuctionsController.cs",
+              "RelativeToolTip": "WebApplication3\\Controllers\\AuctionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:53:49.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TESTING_GUIDE.md",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\TESTING_GUIDE.md",
+              "RelativeDocumentMoniker": "WebApplication3\\TESTING_GUIDE.md",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\TESTING_GUIDE.md",
+              "RelativeToolTip": "WebApplication3\\TESTING_GUIDE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALAAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-07T09:23:08.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DTOs\\AuthDTOs.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\DTOs\\AuthDTOs.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\DTOs\\AuthDTOs.cs",
+              "RelativeToolTip": "WebApplication3\\DTOs\\AuthDTOs.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAKBiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:02:25.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "test-api.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\test-api.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\test-api.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\test-api.ps1",
+              "RelativeToolTip": "WebApplication3\\test-api.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-07T09:23:44.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TestAPI.ps1",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\TestAPI.ps1",
+              "RelativeDocumentMoniker": "WebApplication3\\TestAPI.ps1",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\TestAPI.ps1",
+              "RelativeToolTip": "WebApplication3\\TestAPI.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-07T09:24:09.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Models\\User.cs",
+              "RelativeToolTip": "WebApplication3\\Models\\User.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAEBgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:53:58.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Auction.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Models\\Auction.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Models\\Auction.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\WebApplication3\\WebApplication3\\Models\\Auction.cs",
+              "RelativeToolTip": "WebApplication3\\Models\\Auction.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAIBgwKMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:52:14.229Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

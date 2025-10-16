@@ -1,0 +1,18 @@
+﻿{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Database=AuctionHouseDB;Integrated Security=true;TrustServerCertificate=true;"
+  },
+  "JwtSettings": {
+    "Secret": "YourSuperSecretKeyForJWTTokenGeneration123456789",
+    "Issuer": "AuctionHouseAPI",
+    "Audience": "AuctionHouseClient",
+    "ExpiryInHours": 24
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
